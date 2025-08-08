@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+#container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+}
+
+.password_container {
+    width: 90%;
+    max-width: 45rem;
+    background-color: white;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.password_container > *:not(:last-child) {
+    margin-bottom: 2rem;
+}
+
+.password_container h1 {
+    font-size: 2.5rem;
+}
+
+form input[type="range"] {
+    width: 60%;
+    margin-bottom: .8rem;
+}
+
+form input[type="range"] + p {
+    font-size: 1.7rem;
+}
+
+.user_checks {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.user_checks div {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.user_checks input[type="checkbox"] {
+    width: 2rem;
+    height: 2rem; 
+    border: 3px;    
+}
+
+.user_checks div label {
+    font-size: 1.5rem;
+}
+
+.result {
+    font-size: 2rem;
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    
+    <div id="container">
+        <div class="password_container">
+            <h1>Password Generator</h1>
+            <form>
+                <input type="range" min="8" max="20" name="length" />
+                <p class="length"></p>
+                <div class="user_checks">
+                    <div class="symbol">
+                        <input type="checkbox" id="symbol" name="symbol">
+                        <label for="symbol">Symbols</label>
+                    </div>
+                    <div class="number">
+                        <input type="checkbox" id="number" name="number">
+                        <label for="number">Numbers</label>
+                    </div>
+                </div>
+            </form>
+
+            <p class="result"></p>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
